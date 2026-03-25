@@ -1,0 +1,21 @@
+[package]
+name = "mcp-planetscale"
+version = "1.0.0"
+edition = "2021"
+license = "MIT"
+description = "A Rust MCP server for PlanetScale that exposes stdio-based database tools to MCP hosts."
+readme = "README.md"
+repository = "https://github.com/nth-prime/mcp-planetscale"
+homepage = "https://github.com/nth-prime/mcp-planetscale"
+keywords = ["mcp", "planetscale", "mysql", "ai", "stdio"]
+categories = ["command-line-utilities", "database"]
+rust-version = "1.78"
+
+[[bin]]
+name = "mcp-planetscale"
+path = "src/main.rs"
+
+[dependencies]
+mysql    = { version = "25", features = ["native-tls"] }
+serde    = { version = "1",  features = ["derive"] }
+serde_json = "1"
